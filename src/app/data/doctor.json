@@ -1,0 +1,116 @@
+{
+  "hero": {
+    "name": "Dr. Arjun Malhotra",
+    "subtitle": "Board Certified Plastic Surgeon",
+    "tagline": "Excellence in Aesthetic Surgery",
+    "description": "Transforming lives through precision, expertise, and compassionate care",
+    "ctaText": "Book Consultation",
+    "ctaLink": "#contact"
+  },
+  "about": {
+    "title": "About Dr. Malhotra",
+    "bio": "Dr. Arjun Malhotra is a renowned board-certified plastic surgeon with over 15 years of experience in aesthetic and reconstructive surgery. Trained at AIIMS Delhi and with international fellowships, his artistic approach combined with surgical precision has made him one of the most sought-after surgeons in India.",
+    "highlights": [
+      "AIIMS Delhi Alumni",
+      "15+ Years of Experience",
+      "5,000+ Successful Procedures",
+      "International Training & Awards"
+    ],
+    "certifications": [
+      "Member of Association of Plastic Surgeons of India (APSI)",
+      "Indian Association of Aesthetic Plastic Surgeons",
+      "International Society of Aesthetic Plastic Surgery"
+    ]
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Rhinoplasty",
+      "description": "Achieve facial harmony with precision nose reshaping tailored to your unique features.",
+      "icon": "👃"
+    },
+    {
+      "id": 2,
+      "title": "Facelift",
+      "description": "Natural-looking rejuvenation that turns back the clock while maintaining your identity.",
+      "icon": "✨"
+    },
+    {
+      "id": 3,
+      "title": "Breast Augmentation",
+      "description": "Enhanced confidence through personalized, natural-looking breast enhancement.",
+      "icon": "💎"
+    },
+    {
+      "id": 4,
+      "title": "Liposuction",
+      "description": "Sculpt your ideal silhouette with advanced body contouring techniques.",
+      "icon": "🎯"
+    },
+    {
+      "id": 5,
+      "title": "Mommy Makeover",
+      "description": "Comprehensive restoration to help you reclaim your pre-pregnancy body.",
+      "icon": "🌟"
+    },
+    {
+      "id": 6,
+      "title": "Non-Surgical Treatments",
+      "description": "Minimally invasive options including Botox, fillers, and laser treatments.",
+      "icon": "💉"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Priya S.",
+      "procedure": "Rhinoplasty",
+      "text": "Dr. Malhotra gave me the nose I've always dreamed of. His attention to detail and artistic eye are unmatched. I couldn't be happier with my results.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Neha K.",
+      "procedure": "Facelift",
+      "text": "The entire experience was exceptional. Dr. Malhotra took the time to understand my goals and delivered results that exceeded my expectations. I look like myself, just refreshed!",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Kavita R.",
+      "procedure": "Breast Augmentation",
+      "text": "From consultation to recovery, Dr. Malhotra and his team provided outstanding care. My results are natural and beautiful. I wish I had done this sooner!",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Anjali M.",
+      "procedure": "Mommy Makeover",
+      "text": "Dr. Malhotra helped me regain my confidence after having children. His skill and compassion made all the difference. Truly life-changing results.",
+      "rating": 5
+    }
+  ],
+  "media": {
+    "title": "As Seen In",
+    "outlets": [
+      "Vogue India",
+      "Femina",
+      "Times of India",
+      "Cosmopolitan India",
+      "Elle India"
+    ]
+  },
+  "contact": {
+    "title": "Schedule Your Consultation",
+    "subtitle": "Begin your transformation journey with a personalized consultation",
+    "phone": "+91 7905375415",
+    "whatsapp": "7905375415",
+    "email": "info@drmalhotra.com",
+    "address": "Divine Aesthetics Clinic, Plot 45, Sector 8, Golf Course Road, Gurugram, Haryana 122002",
+    "hours": "Monday - Saturday: 10:00 AM - 7:00 PM"
+  },
+  "gallery": {
+    "title": "Real Results",
+    "subtitle": "Before & After Gallery"
+  }
+}
